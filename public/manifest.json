@@ -1,0 +1,17 @@
+{
+    "name": "키위사주 - 나의 운명을 읽다",
+    "short_name": "키위사주",
+    "description": "최고 경지의 키위동자가 들려주는 신통방통한 사주 분석",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0F0F18",
+    "theme_color": "#BEF264",
+    "icons": [
+        {
+            "src": "/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
