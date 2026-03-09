@@ -94,7 +94,7 @@ export default function SajuCard({ pillars }: Props) {
                                                 padding: '2px 10px', borderRadius: '99px',
                                             }}>나</div>
                                         )}
-                                        <div style={{ fontFamily: 'Noto Serif KR, serif', fontSize: '36px', fontWeight: 900, color, lineHeight: 1, marginBottom: '6px' }}>
+                                        <div style={{ fontFamily: 'Noto Serif KR, serif', fontSize: 'clamp(24px, 6vw, 36px)', fontWeight: 900, color, lineHeight: 1, marginBottom: '6px', whiteSpace: 'nowrap' }}>
                                             {pillar.heavenlyStem}
                                         </div>
                                         <div style={{ fontSize: '12px', fontWeight: 600, color }}>
@@ -114,7 +114,7 @@ export default function SajuCard({ pillars }: Props) {
                                         border: '1px solid var(--border)',
                                         marginBottom: '8px',
                                     }}>
-                                        <div style={{ fontFamily: 'Noto Serif KR, serif', fontSize: '30px', fontWeight: 900, color: 'var(--text-primary)', lineHeight: 1, marginBottom: '6px' }}>
+                                        <div style={{ fontFamily: 'Noto Serif KR, serif', fontSize: 'clamp(20px, 5vw, 30px)', fontWeight: 900, color: 'var(--text-primary)', lineHeight: 1, marginBottom: '6px', whiteSpace: 'nowrap' }}>
                                             {pillar.earthlyBranch}
                                         </div>
                                         <div style={{ fontSize: '11px', color: 'var(--text-secondary)', fontWeight: 600 }}>

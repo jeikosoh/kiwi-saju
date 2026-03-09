@@ -33,7 +33,7 @@ export default function HomePage() {
               letterSpacing: '-0.02em',
               marginBottom: '20px',
             }}>
-              <span style={{ color: 'var(--purple)' }}>키위애기씨</span><br />
+              <span style={{ color: 'var(--purple)' }}>키위동자</span><br />
               점성술
             </h1>
           </div>
